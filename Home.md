@@ -12,3 +12,6 @@ architecture-beta
     disk1:T -- B:server
     disk2:T -- B:db
 ```
+
+image from drawio
+![Drawio demo](https://github.com/Master-Oliveira/internal-demo/blob/feature/workflows/Untitled%20Diagram.drawio.svg)
